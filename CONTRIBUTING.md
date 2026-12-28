@@ -1,13 +1,14 @@
 # Contributing Guidelines
 
 We're posting these examples on GitHub to support the NVIDIA LLM community and facilitate feedback.
-We invite contributions!
+Only repository collaborators can open pull requests. Report bugs or suggest changes through [GitHub Issues](https://github.com/wandb/data-flywheel-nvidia/issues).
 
 Use the following guidelines to contribute to this project.
 
 
 ## Pull Requests
-Developer workflow for code contributions is as follows:
+
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/data-flywheel-nvidia/issues).
 
 1. Developers must first [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) the upstream this repository.
 2. Git clone the forked repository and push changes to the personal fork.
